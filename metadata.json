@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Lagos",
+  "description": "Mobile-first Nigerian luxury boutique storefront and admin inventory manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
